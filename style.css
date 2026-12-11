@@ -1,0 +1,33 @@
+.section-three {
+    color: yellow;
+    background-color: purple;
+    padding: 20px;
+    border-radius:20px;
+}
+/* 
+.h2 {
+    color: green;
+} */
+
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    color: black;
+}
+
+.badge {
+    background-color: lightblue;
+    padding: 8px;
+    border-radius:20px;
+}
+
+#profile-card {
+    background-color:pink;
+    border:2px solid black;
+    padding: 20px;
+    text-align: center;
+}
